@@ -1,8 +1,8 @@
 # Prerequisites
 * As the proposal discussion pillar was designed for off-chain discussion it will require a Postgres DB to store any user discussion information 
 
-# Note Worthy Mentions
-* As stated above because this service covers off chain discussions when initially launch the DB will be empty and so there will be nothing to load when the respective pages are accessed for the frontend UI 
+# Notice
+* As stated above because this service covers off chain discussions when initially launched the DB will be empty and so there will be nothing to load when the respective pages are accessed from the frontend UI 
 * This pillar covers both the Budget Proposals and Governance Actions -> Proposals area 
 
 # Setting Up the Proposal Discussion Pillar 
