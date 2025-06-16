@@ -5,6 +5,6 @@
 
 # Setting Up the Outcomes Pillar
 * Review outcomes -> oc-env-vars.yaml file and add your custom env vars
-* Review outcomes -> outcomes.yaml ensuring to update the Deployment Containers Image Spec with the associated image for the service (these can be custom or the images referenced in the current deployments) and metadata -> namespace if not using the default govtool
+* Review outcomes -> outcomes.yaml ensuring to update the Deployment Containers Image Spec with the associated image for the service (these can be custom or the images referenced in the current deployments) and metadata -> namespace if not using the default govtool namespace
 * Create the Kubernetes Secrets which will house the env vars using `kubectl apply` and `kubectl create secret` in your chosen namespace
 * Use `kubectl apply` to launch the outcomes pillar in the same namespace as your secrets
