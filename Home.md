@@ -5,4 +5,6 @@
 
 [Core Govtool](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Core-GovTool)
 
+[Proposal Discussion Pillar](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Proposal-Discussion-Pillar)
+
 [Outcomes Pillar](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Outcomes-Pillar)
