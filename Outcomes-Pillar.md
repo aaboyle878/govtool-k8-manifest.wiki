@@ -3,6 +3,9 @@
 * This service will also need to access a db-sync instance to successfully retrieve any Governance Actions that have been raised in the past 
 * A valid IPFS Gateway will also need to be passed as an env var to the service to ensure the metadata associated with the Governance Action can be displayed
 
+# Notice
+As the instance of [Cardano GovTool](https://gov.tools) uses a DB-Sync with which leverages some of the input options available in the config file everything may not display identically when running locally e.g. 3rd party providers may not have access to the pool stat table meaning SPO voting may not show/be accurate 
+
 # Setting Up the Outcomes Pillar
 * Review outcomes -> oc-env-vars.yaml file and add your custom env vars
 * Review outcomes -> outcomes.yaml ensuring to update the Deployment Containers Image Spec with the associated image for the service (these can be custom or the images referenced in the current deployments) and metadata -> namespace if not using the default govtool namespace
