@@ -1,1 +1,7 @@
-Welcome to the govtool-k8-manifest wiki!
+# Contents 
+[Getting Started](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Getting-Started)
+
+[Setting up your Ingress](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Setting-up-Your-Ingress)
+
+[Core Govtool](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Core-GovTool)
+
