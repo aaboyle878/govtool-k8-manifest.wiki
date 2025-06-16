@@ -9,7 +9,7 @@ Core Govtool is comprised of the frontend, backend and metadata services which w
 with or without a wallet connected 
 
 # Prerequisites
-To run Core GovTool you will need access to a **DB-Sync Instance for the network you wish to connect to**, this can be run locally or via a third party e.g. Demeter.
+To run Core GovTool you will need access to a **DB-Sync Instance**, this can be run locally or via a third party e.g. Demeter.
 This is a dependency of the backend service which will query the information stored in DB-Sync to retrieve and populate the respective pages with information checking for any issues using the Metadata Validation service
 
 # Setting up Core GovTool
