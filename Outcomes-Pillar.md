@@ -1,3 +1,6 @@
+# [Outcomes Pillar](https://github.com/IntersectMBO/govtool-outcomes-pillar)
+The Governance Actions Outcomes Pillar backend when combined with the Core GovTool Frontend UI will enable viewing of the Governance Actions -> Outcomes section 
+
 # Prerequisites 
 * This service will also need to access a db-sync instance to successfully retrieve any Governance Actions that have been raised in the past 
 * A valid IPFS Gateway will also need to be passed as an env var to the service to ensure the metadata associated with the Governance Action can be displayed
