@@ -9,9 +9,9 @@ The Governance Actions Outcomes Pillar backend when combined with the Core GovTo
 As the instance of [Cardano GovTool](https://gov.tools) uses a DB-Sync with which leverages some of the input options available in the config file everything may not display identically when running locally e.g. 3rd party providers may not have access to the pool stat table meaning SPO voting may not show/be accurate 
 
 # Setting Up the Outcomes Pillar
-* Review outcomes -> oc-env-vars.yaml file and add your custom env vars
-* Review outcomes -> outcomes.yaml ensuring to update the Deployment Containers Image Spec with the associated image for the service (these can be custom or the images referenced in the current deployments) and metadata -> namespace if not using the default govtool namespace
-* Create the Kubernetes Secrets which will house the env vars using `kubectl create secret` and `kubectl apply` in your chosen namespace
-* Use `kubectl apply` to launch the outcomes pillar in the same namespace as your secrets
+* Review [oc-env-vars.yaml](https://github.com/aaboyle878/govtool-k8-manifest/blob/6f297e580250882dcefcfbef4f4abcbf56a6ead4/govtool/mainnet/outcomes/oc-env-vars.yaml) and add your custom env vars
+* Review [outcomes.yaml](https://github.com/aaboyle878/govtool-k8-manifest/blob/6f297e580250882dcefcfbef4f4abcbf56a6ead4/govtool/mainnet/outcomes/outcomes.yaml) ensuring to update the [Deployment Containers Image Spec](https://github.com/aaboyle878/govtool-k8-manifest/blob/6f297e580250882dcefcfbef4f4abcbf56a6ead4/govtool/mainnet/outcomes/outcomes.yaml#L34) with the associated image for the service (these can be custom or the images referenced in the current deployments) and [metadata -> namespace](https://github.com/aaboyle878/govtool-k8-manifest/blob/6f297e580250882dcefcfbef4f4abcbf56a6ead4/govtool/mainnet/outcomes/outcomes.yaml#L5) if not using the default govtool namespace
+* Create the Kubernetes Secrets which will house the env vars using `kubectl apply` in your chosen namespace
+* Use `kubectl apply` to launch the outcomes pillar in the same namespace as your secrets -- ([kubectl links](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Quick-Links))
 
 ### ▶️ [Up Next Quick Links](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Quick-Links)
