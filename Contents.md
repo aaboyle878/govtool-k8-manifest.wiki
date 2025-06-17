@@ -11,4 +11,4 @@
 
 [Quick Links](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Quick-Links)
 
-### ▶️ [Up Next Getting Started](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Getting-Started)
+### ▶️ [Up Next - Getting Started](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Getting-Started)
