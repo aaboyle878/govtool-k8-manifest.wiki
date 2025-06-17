@@ -13,7 +13,54 @@ To run Core GovTool you will need access to a **DB-Sync Instance**, this can be 
 This is a dependency of the backend service which will query the information stored in DB-Sync to retrieve and populate the respective pages with information checking for any issues using the Metadata Validation service
 
 # Notice
-As the instance of [Cardano GovTool](https://gov.tools) uses a DB-Sync with which leverages some of the input options available in the config file everything may not display identically when running locally e.g. 3rd party providers may not have access to the pool stat table meaning SPO voting may not show/be accurate 
+As the instance of [Cardano GovTool](https://gov.tools) uses a DB-Sync with which leverages some of the input options available in the config file everything may not display identically when running locally e.g. 3rd party providers may not have access to the pool stat table meaning SPO voting may not shown/be accurate 
+
+The Backend service heavily utilises the utxo_view shipped as standard with db-sync, however in some instances, depending on the config used, it can encounter issues. Below are two examples of how this view can be re-created if required:
+
+13.6.0.4
+
+`CREATE OR REPLACE VIEW public.utxo_view
+ AS
+ SELECT tx_out.id,
+    tx_out.tx_id,
+    tx_out.index,
+    address.address,
+    address.has_script AS address_has_script,
+    address.payment_cred,
+    tx_out.stake_address_id,
+    tx_out.value,
+    tx_out.data_hash,
+    tx_out.inline_datum_id,
+    tx_out.reference_script_id,
+    tx_out.consumed_by_tx_id
+   FROM tx_out
+     LEFT JOIN tx_in ON tx_out.tx_id = tx_in.tx_out_id AND tx_out.index::smallint = tx_in.tx_out_index::smallint
+     LEFT JOIN tx ON tx.id = tx_out.tx_id
+     LEFT JOIN address ON address.id = tx_out.address_id
+     LEFT JOIN block ON tx.block_id = block.id
+  WHERE tx_in.tx_in_id IS NULL AND block.epoch_no IS NOT NULL AND tx_out.consumed_by_tx_id IS NULL;
+`
+
+previous versions
+
+`
+CREATE OR REPLACE VIEW public.utxo_view
+ AS
+ SELECT tx_out.id,
+    tx_out.tx_id,
+    tx_out.index,
+    tx_out.stake_address_id,
+    tx_out.value,
+    tx_out.data_hash,
+    tx_out.inline_datum_id,
+    tx_out.reference_script_id,
+    tx_out.consumed_by_tx_id,
+    tx_out.address_id
+    FROM tx_out
+     LEFT JOIN tx_in ON tx_out.tx_id = tx_in.tx_out_id AND tx_out.index::smallint = tx_in.tx_out_index::smallint
+     LEFT JOIN tx ON tx.id = tx_out.tx_id
+     LEFT JOIN block ON tx.block_id = block.id
+  WHERE tx_out.consumed_by_tx_id is NULL AND tx_in.tx_in_id IS NULL AND block.epoch_no IS NOT NULL;`
 
 # Setting up Core GovTool
 1. Review the frontend -> fe-env-vars.yaml and the backend -> config.json files and add your custom env vars 
