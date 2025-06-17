@@ -1,6 +1,6 @@
 # Prerequisites
-* It is heavily advised that the repos for all the pillars of GovTool that you would like to deploy be forked into you own local copy. (Each section contains links back to the parent repo, links can also be found in the README file of this repo)
-* After forking the repo it is recommended to have a look at the Check and Build workflows as these are used by the respective upstream repos to build the images used in production. (these can be found in the .github -> workflows -> *.yml)
+* It is heavily advised that the repos for all the pillars of GovTool that you would like to deploy be forked into you own local copy. (Each section title links back to the parent repo, links can also be found in the README file of this repo)
+* After forking the repo it is recommended to have a look at the Check and Build workflows as these are used by the respective upstream repos to build the images used in production. [Links to each of the workflows used can be found here](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Quick-Links)
 * Each of the Upstream repos will use environment variables similar to those which are listed in the env-vars.yaml files for each respective pillar with the exception of the GovTool backend which will rely upon the config.json however for deployment purposes this will just need to be treated as a secret similar to how the env-vars.yaml files are
 * As this was designed to be run locally using a Minikube cluster it is advised to have Docker installed and a Minikube Image downloaded locally 
 
