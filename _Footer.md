@@ -1,1 +1,0 @@
-Go to [Proposal Discussion Pillar](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Proposal-Discussion-Pillar)
