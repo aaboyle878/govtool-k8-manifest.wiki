@@ -14,4 +14,4 @@ As the instance of [Cardano GovTool](https://gov.tools) uses a DB-Sync with whic
 * Create the Kubernetes Secrets which will house the env vars using `kubectl apply` in your chosen namespace
 * Use `kubectl apply` to launch the outcomes pillar in the same namespace as your secrets -- ([kubectl links](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Quick-Links))
 
-### ▶️ [Up Next Quick Links](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Quick-Links)
+### ▶️ [Up Next - Quick Links](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Quick-Links)
