@@ -6,7 +6,7 @@
 
 # Pillar Naming Conventions
 Throughout this Wiki section you may find multiple references to backend and frontend services for the sake of clarity the following will be true:
-* pdf backend will reference the GovTool Proposal Discussion Pillar
+* pdf backend will reference the GovTool Proposal Pillar
 * outcomes backend will reference the GovTool Outcomes Pillar
 * backend will reference the Core GovTool Backend 
 * metadata will reference the Core GovTool Metadata Validation Backend 
