@@ -9,7 +9,7 @@ If planning to run everything via localhost as is currently done in the example 
 2. Install a root CA for you system to avoid any network certificate errors as the different services attempt to communicate with each other and create a tls certificate and key file for use with the cluster
 3. The name space you will deploy your ingress service to (testing on multiple different Minikube images has proven that the default namespace is not suitable to have deploy the ingress and so may lead to issues) in the example file we have choose the govtool namespace which has been referenced in the yaml files for the other services
 4. Make any desired modifications for the services and domains you which to test with
-5. Use kubectl apply to start your ingress service 
+5. Use `kubectl apply` to start your ingress service 
 
 ### ▶️ [Up Next Core GovTool](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Core-GovTool)
 
