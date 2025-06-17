@@ -68,4 +68,4 @@ CREATE OR REPLACE VIEW public.utxo_view
 3. Create the Kubernetes Secrets which will house the env vars using `kubectl apply` and `kubectl create secret` (this will be used with the [config.json](https://github.com/aaboyle878/govtool-k8-manifest/blob/6f297e580250882dcefcfbef4f4abcbf56a6ead4/govtool/mainnet/backend/config.json)) in your chosen namespace
 4. Use `kubectl apply` to launch the frontend backend and metadata services in the same namespace as your secrets -- ([kubectl links](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Quick-Links))
 
-### ▶️ [Up Next - Proposal Pillar](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Proposal-Discussion-Pillar)
+### ▶️ [Up Next - Proposal Pillar](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Proposal-Pillar)
