@@ -14,4 +14,4 @@ The Proposal Discussion Pillar backend when combined with the Core GovTool Front
 * Create the Kubernetes Secrets which will house the env vars using `kubectl apply` in your chosen namespace
 * Use `kubectl apply` to first create the pdf db and then pdf service in the same namespace as your secrets -- ([kubectl links](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Quick-Links))
 
-### ▶️ [Up Next Outcomes Pillar](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Outcomes-Pillar)
+### ▶️ [Up Next - Outcomes Pillar](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Outcomes-Pillar)
