@@ -13,3 +13,5 @@ As the instance of [Cardano GovTool](https://gov.tools) uses a DB-Sync with whic
 * Review outcomes -> outcomes.yaml ensuring to update the Deployment Containers Image Spec with the associated image for the service (these can be custom or the images referenced in the current deployments) and metadata -> namespace if not using the default govtool namespace
 * Create the Kubernetes Secrets which will house the env vars using `kubectl create secret` and `kubectl apply` in your chosen namespace
 * Use `kubectl apply` to launch the outcomes pillar in the same namespace as your secrets
+
+### ▶️ [Up Next Quick Links](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Quick-Links)
