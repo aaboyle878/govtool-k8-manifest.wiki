@@ -8,3 +8,6 @@
 [Proposal Discussion Pillar](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Proposal-Discussion-Pillar)
 
 [Outcomes Pillar](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Outcomes-Pillar)
+
+
+### ▶️ [Up Next Getting Started](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Getting-Started)
