@@ -67,3 +67,5 @@ CREATE OR REPLACE VIEW public.utxo_view
 2. Review frontend -> frontend.yaml, backend -> backend.yaml and metadata -> metadata.yaml ensuring to update the Deployment Containers Image Spec with the associated image for the service (these can be custom or the images referenced in the current deployments) and metadata -> namespace if not using the default govtool namespace
 3. Create the Kubernetes Secrets which will house the env vars using `kubectl apply` and `kubectl create secret` in your chosen namespace
 4. Use `kubectl apply` to launch the frontend backend and metadata services in the same namespace as your secrets 
+
+### ▶️ [Up Next Proposal Discussion Pillar](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Proposal-Discussion-Pillar)
