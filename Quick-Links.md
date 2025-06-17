@@ -17,3 +17,5 @@
 * [Create Secret](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_secret/) 
 * [Apply file](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_apply/)
 * [Patching](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_patch/)
+
+### ↩️ [Back to Contents Page](https://github.com/aaboyle878/govtool-k8-manifest/wiki/Contents)
