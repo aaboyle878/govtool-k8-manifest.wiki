@@ -1,5 +1,3 @@
-# Quick Links
-
 ## Build Workflows 
 * [Core Govtool](https://github.com/IntersectMBO/govtool/blob/bdea53d06e3b65a4f2531551c8201db2db3681ce/.github/workflows/build-from-main.yml)
 * [Proposal Pillar](https://github.com/IntersectMBO/govtool-proposal-pillar/blob/0bc51ed9051965291340b21e4f2df368eb54e20b/.github/workflows/merge.yaml)
